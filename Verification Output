@@ -1,0 +1,18 @@
+[2026-12-30 05:53:43 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out 
+warning: Some design elements have no explicit time unit and/or
+      : time precision. This may cause confusing timing results.
+      : Affected design elements are:
+      :   -- module uart_tx declared here: design.sv:2
+design.sv:44: vvp.tgt sorry: Case unique/unique0 qualities are ignored.
+VCD info: dumpfile uart_tx.vcd opened for output.
+[101500000] PASS: Sent 0x55 | Received 0x55
+[203500000] PASS: Sent 0xaa | Received 0xaa
+[305500000] PASS: Sent 0x00 | Received 0x00
+[407500000] PASS: Sent 0xff | Received 0xff
+[509500000] PASS: Sent 0xa3 | Received 0xa3
+Simulation complete.
+testbench.sv:111: $finish called at 513500000 (1ps)
+Finding VCD file...
+./uart_tx.vcd
+[2026-12-30 05:53:43 UTC] Opening EPWave...
+Done
