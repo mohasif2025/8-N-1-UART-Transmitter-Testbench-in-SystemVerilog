@@ -81,7 +81,7 @@ module tb_uart_tx;
 
     // 6. Main test sequence
     initial begin
-        // Optional: dump waveforms for GTKWave / simulator viewer
+        // Optional: dump waveforms for GTKWave
         $dumpfile("uart_tx.vcd");
         $dumpvars(0, tb_uart_tx);
 
